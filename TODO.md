@@ -25,14 +25,14 @@ Useful links regarding iOS image preparation & file system:
 
 # -- Plugin --
 * more file viewer
-  *   .pdf
-*   .sql
-*   .gif
+  * .pdf
+  * .sql
+  * .gif
 * more analyzer
-** googlemap analyzer
-** facebook analyzer
-** photo/audio/video analyzer
-** and more...
+  * googlemap analyzer
+  * facebook analyzer
+  * photo/audio/video analyzer
+  * and more...
 * HFSX extractor (after get the iOS image)
 * create separtate plugin interfaces for different types of plugins.
 
