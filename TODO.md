@@ -20,7 +20,6 @@ Useful links regarding iOS image preparation & file system:
 * add progress bar to all process which requires waiting. eg: analyze, reading, writing ...
 
 # -- Data Base --
-* some bugs with the search filter need to be fixed
 
 # -- Plugin --
 * more file viewer
