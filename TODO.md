@@ -25,9 +25,9 @@ Useful links regarding iOS image preparation & file system:
 
 # -- Plugin --
 * more file viewer
-+ .pdf
-+ .sql
-+ .gif
+*   .pdf
+*   .sql
+*   .gif
 * more analyzer
 ** googlemap analyzer
 ** facebook analyzer
