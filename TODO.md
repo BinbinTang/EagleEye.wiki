@@ -32,6 +32,7 @@ Useful links regarding iOS image preparation & file system:
   * photo/audio/video analyzer
   * and more...
 * HFSX extractor (after get the iOS image)
+* Take into account of timezone in timestamp
 * create separtate plugin interfaces for different types of plugins.
 
 # -- Multi-platform --
