@@ -1,6 +1,6 @@
-# Data
+# == Data Acquisition==
 ## iOS
 ## Android
-# UI
-# DB
-# Plugin
+# == UI Design ==
+# == Data Base ==
+# == Plugin ==
