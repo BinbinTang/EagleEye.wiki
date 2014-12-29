@@ -35,3 +35,6 @@ Useful links regarding iOS image preparation & file system:
 ** and more...
 * HFSX extractor (after get the iOS image)
 * create separtate plugin interfaces for different types of plugins.
+
+# -- Multi-platform --
+* test software on Windows/Linux/Mac OS
