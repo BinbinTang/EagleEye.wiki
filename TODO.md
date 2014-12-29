@@ -21,6 +21,7 @@ Useful links regarding iOS image preparation & file system:
 
 # -- Data Base --
 * some bugs with the search filter need to be fixed
+* progressive loading? load the top layer folders and only load the sub files when user opens the folder.
 
 # -- Plugin --
 * more file viewer
