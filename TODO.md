@@ -1,3 +1,7 @@
+# -- Data Carving --
+* Add a folder inside the output folder with the device name which will contains all device partitions
+
+
 # -- Data Acquisition --
 prepare one iOS device image with the following content:
 * call history
@@ -18,8 +22,11 @@ Useful links regarding iOS image preparation & file system:
 * automate UI layout 
 * put side panel into plugin instead as part of the main window?? Some views may not need filter. Also it's easier to put filter together with the view in plugin.
 * add progress bar to all process which requires waiting. eg: analyze, reading, writing ...
+* change color scheme from black into normal
+* Do Validation for UI and Backend for Unique Device Name and Valid Path Name
 
 # -- Data Base --
+* Include the device folder path in database and include get and set function.
 
 # -- Plugin --
 * more file viewer
