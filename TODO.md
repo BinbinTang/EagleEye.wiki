@@ -1,6 +1,6 @@
 # -- Data Carving --
-* Add a folder inside the output folder with the device name which will contains all device partitions
-
+* Add a folder inside the output folder with the device name which will contains all device partitions 
+(Completed)
 
 # -- Data Acquisition --
 prepare one iOS device image with the following content:
@@ -24,9 +24,11 @@ Useful links regarding iOS image preparation & file system:
 * add progress bar to all process which requires waiting. eg: analyze, reading, writing ...
 * change color scheme from black into normal
 * Do Validation for UI and Backend for Unique Device Name and Valid Path Name
+(Completed for Unique Device Name and Empty Fields. Valid Path Name have to go through carving stage before validation thus unable to do it during importing)
 
 # -- Data Base --
 * Include the device folder path in database and include get and set function.
+(Completed)
 
 # -- Plugin --
 * more file viewer
