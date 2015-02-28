@@ -136,3 +136,20 @@ Returns the correct plugin type.
 	public Type getType() {
 		return Type.GUI_VIEW;
 	}
+
+##### Step 5: Implement getName() 
+Give your plugin a custom name. This name will be displayed in the tool bar to identify your GUI View.
+
+    @Override
+	public String getName() {
+		return "Contact History";
+	}
+
+##### Step 6: Implement setAvailablePlugins() 
+If your GUI View plugin need to use other plugin's results you should store the plugin lists being passed to your plugin at program initialization stage.
+
+    @Override
+	public int setAvailablePlugins(List<Plugin> pls) {
+		availablePluginList = pls;
+		return 0;
+	}
