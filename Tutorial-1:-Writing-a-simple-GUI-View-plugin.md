@@ -4,7 +4,7 @@ A GUI View plugin is a plugin that can be displayed on the program's main window
 
 The above image demonstrates the behaviour of one of such plugins. The plugin draws a graph in the main window. Now let's see how can we develop a plugin like this.
 
-### Step 1: Create a class which implements the plugin interface
+##### Step 1: Create a class which implements the plugin interface
 
     import java.util.List;
     import eagleeye.api.plugin.Plugin;
@@ -61,4 +61,4 @@ The above image demonstrates the behaviour of one of such plugins. The plugin dr
 
     }
 
-### Step 2: Implement the essential methods
+##### Step 2: Implement the essential methods
