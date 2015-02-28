@@ -83,4 +83,4 @@ The above image demonstrates the behaviour of one of such plugins. The plugin dr
 		return 1;
 	}
 
-##### Step 2: Implement getResult()
+##### Step 3: Implement getResult()
