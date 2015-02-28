@@ -1,3 +1,3 @@
 EagleEyeAPI
 
-*[DBController](https://github.com/BinbinTang/EagleEye/wiki/DBController)
+* [DBController](https://github.com/BinbinTang/EagleEye/wiki/DBController)
