@@ -1,4 +1,4 @@
-        /**
+/**
 	 * <p>
 	 * Set the device id which will be used to query the database.
 	 * <p>
