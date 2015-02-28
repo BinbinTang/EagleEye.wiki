@@ -131,6 +131,7 @@ GUI Plugin need to return a JavaFX Node Object in order to be displayed by the m
 
 ##### Step 4: Implement getType() 
 Returns the correct plugin type.
+
     @Override
 	public Type getType() {
 		return Type.GUI_VIEW;
