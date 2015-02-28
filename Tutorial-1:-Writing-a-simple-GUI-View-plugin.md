@@ -82,3 +82,5 @@ The above image demonstrates the behaviour of one of such plugins. The plugin dr
 		error = true;
 		return 1;
 	}
+
+##### Step 2: Implement getResult()
