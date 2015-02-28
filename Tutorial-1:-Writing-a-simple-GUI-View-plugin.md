@@ -62,6 +62,8 @@ The above image demonstrates the behaviour of one of such plugins. The plugin dr
     }
 
 ##### Step 2: Implement setParameter()
+GUI View plugins will receive a DBController from main program. DBController is an interface which had been stored in an Object List and passed to this plugin as parameter list. Therefore, we need to first decompose the parameter list and parse the object back to DBController. While doing so, we have to handle possible errors such as wrong input and null.
+
     @Override
 	public int setParameter(List param) {
 		error =false;
@@ -73,10 +75,9 @@ The above image demonstrates the behaviour of one of such plugins. The plugin dr
 			error = true;
 			return 1;
 		}
-		Object o = param.get(0);
-		if(o.getClass().equals(String.class)){
-			//set variables used by this plugin
-			inputString = (String) o;
+		Class[] interfaces = o.getClass().getInterfaces();
+		if(interfaces[0].equals(DBController.class)){
+			dbController = (DBController) o;
 			return 0;
 		}
 		error = true;
@@ -84,6 +85,8 @@ The above image demonstrates the behaviour of one of such plugins. The plugin dr
 	}
 
 ##### Step 3: Implement getResult()
+GUI Plugin need to return a JavaFX Node Object in order to be displayed by the main program. The following code shows an example of creating such a Node Object. You may create any view objects as long as you return a Node object.
+
     @Override
 	public Object getResult() {
 		NumberAxis xAxis = new NumberAxis(1, 31, 1);
@@ -124,4 +127,11 @@ The above image demonstrates the behaviour of one of such plugins. The plugin dr
         ac.setTitle("Contact History");
 	    System.out.println("chart initialized");
 		return ac;
+	}
+
+##### Step 4: Implement getType() 
+Returns the correct plugin type.
+    @Override
+	public Type getType() {
+		return Type.GUI_VIEW;
 	}
