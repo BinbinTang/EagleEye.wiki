@@ -61,7 +61,7 @@ The above image demonstrates the behaviour of one of such plugins. The plugin dr
 
     }
 
-##### Step 2: Implement setParameter()
+##### Step 2: Implement setParameter() , hasError()
 GUI View plugins will receive a DBController from main program. DBController is an interface which had been stored in an Object List and passed to this plugin as parameter list. Therefore, we need to first decompose the parameter list and parse the object back to DBController. While doing so, we have to handle possible errors such as wrong input and null.
 
     @Override
@@ -84,11 +84,18 @@ GUI View plugins will receive a DBController from main program. DBController is 
 		return 1;
 	}
 
+    @Override
+	public boolean hasError() {
+		return error;
+	}
+
+
 ##### Step 3: Implement getResult()
 GUI Plugin need to return a JavaFX Node Object in order to be displayed by the main program. The following code shows an example of creating such a Node Object. You may create any view objects as long as you return a Node object.
 
     @Override
 	public Object getResult() {
+		if(hasError()) return null;
 		NumberAxis xAxis = new NumberAxis(1, 31, 1);
         	NumberAxis yAxis = new NumberAxis();
 		AreaChart<Number,Number> ac = new AreaChart<Number,Number>(xAxis,yAxis);
