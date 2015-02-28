@@ -90,43 +90,13 @@ GUI Plugin need to return a JavaFX Node Object in order to be displayed by the m
     @Override
 	public Object getResult() {
 		NumberAxis xAxis = new NumberAxis(1, 31, 1);
-        NumberAxis yAxis = new NumberAxis();
-		AreaChart<Number,Number> ac = 
-            new AreaChart<Number,Number>(xAxis,yAxis);
-        ac.setTitle("Temperature Monitoring (in Degrees C)");
- 
-        XYChart.Series seriesApril= new XYChart.Series();
-        seriesApril.setName("April");
-        seriesApril.getData().add(new XYChart.Data(1, 4));
-        seriesApril.getData().add(new XYChart.Data(3, 10));
-        seriesApril.getData().add(new XYChart.Data(6, 15));
-        seriesApril.getData().add(new XYChart.Data(9, 8));
-        seriesApril.getData().add(new XYChart.Data(12, 5));
-        seriesApril.getData().add(new XYChart.Data(15, 18));
-        seriesApril.getData().add(new XYChart.Data(18, 15));
-        seriesApril.getData().add(new XYChart.Data(21, 13));
-        seriesApril.getData().add(new XYChart.Data(24, 19));
-        seriesApril.getData().add(new XYChart.Data(27, 21));
-        seriesApril.getData().add(new XYChart.Data(30, 21));
+        	NumberAxis yAxis = new NumberAxis();
+		AreaChart<Number,Number> ac = new AreaChart<Number,Number>(xAxis,yAxis);
+        	ac.setTitle("Temperature Monitoring (in Degrees C)");
+
+        	PlotChart();
         
-        XYChart.Series seriesMay = new XYChart.Series();
-        seriesMay.setName("May");
-        seriesMay.getData().add(new XYChart.Data(1, 20));
-        seriesMay.getData().add(new XYChart.Data(3, 15));
-        seriesMay.getData().add(new XYChart.Data(6, 13));
-        seriesMay.getData().add(new XYChart.Data(9, 12));
-        seriesMay.getData().add(new XYChart.Data(12, 14));
-        seriesMay.getData().add(new XYChart.Data(15, 18));
-        seriesMay.getData().add(new XYChart.Data(18, 25));
-        seriesMay.getData().add(new XYChart.Data(21, 25));
-        seriesMay.getData().add(new XYChart.Data(24, 23));
-        seriesMay.getData().add(new XYChart.Data(27, 26));
-        seriesMay.getData().add(new XYChart.Data(31, 26));
-        
-        ac.getData().addAll(seriesApril, seriesMay);
-        ac.setTitle("Contact History");
-	    System.out.println("chart initialized");
-		return ac;
+		return (Node) ac;
 	}
 
 ##### Step 4: Implement getType() 
@@ -152,4 +122,18 @@ If your GUI View plugin need to use other plugin's results you should store the 
 	public int setAvailablePlugins(List<Plugin> pls) {
 		availablePluginList = pls;
 		return 0;
+	}
+
+##### Step 7: Implement setMarkedItems() , getMarkedItems()
+If your plugin allows user to interact and mark files. You should implement these two methods. 
+
+    @Override
+	public Object getMarkedItems() {
+		List<List<String>> markedFiles = myMarkedFiles.toListList();
+		return markedFiles ;
+	}
+	@Override
+	public void setMarkedItems(Object list) {
+		myMarkedFiles = new MyMarkedFiles();
+		myMarkedFiles.restore((List<List<String>>) list);
 	}
