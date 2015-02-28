@@ -5,7 +5,7 @@
 	 * @param deviceID - int which corresponds to a device.
 	 */
 	public void setDeviceID(int deviceID);
- 
+
 	/**
 	 * <p>
 	 * Returns the device id used.
