@@ -1,10 +1,11 @@
-/**
+     /**
 	 * <p>
 	 * Set the device id which will be used to query the database.
 	 * <p>
 	 * @param deviceID - int which corresponds to a device.
 	 */
 	public void setDeviceID(int deviceID);
+
 	/**
 	 * <p>
 	 * Returns the device id used.
@@ -12,6 +13,7 @@
 	 * @return - int which corresponds to the device ID. -1 if not set.
 	 */
 	public int getDeviceID();
+
 	/**
 	 * <p>
 	 * Returns the location on local disk space where the device's
@@ -20,6 +22,7 @@
 	 * @return - String of path.
 	 */
 	public String getDeviceRootPath();
+
 	/**
 	 * <p>
 	 * Returns a list of all devices stored in the database.
@@ -27,6 +30,7 @@
 	 * @return - List of EagleDevice object
 	 */
 	public ArrayList<EagleDevice> getAllDevices();
+
 	/**
 	 * <p>
 	 * Returns a list of all device names stored in the database.
@@ -34,6 +38,7 @@
 	 * @return - List of String each corresponds to a device name.
 	 */
 	public ArrayList<String> getAllDeviceNames();
+
 	/**
 	 * <p>
 	 * Returns a list of all directories stored in the database for
@@ -44,6 +49,7 @@
 	 * in a tree structure.
 	 */
 	public ArrayList<EagleDirectory> getAllDirectoriesAndFiles();
+
 	/**
 	 * <p>
 	 * Returns a list of all directories stored in the database for
@@ -52,6 +58,7 @@
 	 * @return - List of EagleDirectory object
 	 */
 	public ArrayList<EagleDirectory> getAllDirectories();
+
 	/**
 	 * <p>
 	 * Returns a list of all files in in the database for
@@ -60,6 +67,7 @@
 	 * @return - List of EagleFile object
 	 */
 	public ArrayList<EagleFile> getAllFiles();
+
 	/**
 	 * <p>
 	 * Returns a list of files in the database for
