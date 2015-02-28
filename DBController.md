@@ -1,11 +1,10 @@
-    /**
+    `/**
 	 * <p>
 	 * Set the device id which will be used to query the database.
 	 * <p>
 	 * @param deviceID - int which corresponds to a device.
 	 */
-	public void setDeviceID(int deviceID);
-
+	public void setDeviceID(int deviceID);`
 
 	/**
 	 * <p>
