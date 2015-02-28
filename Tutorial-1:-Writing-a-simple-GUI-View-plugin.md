@@ -61,4 +61,24 @@ The above image demonstrates the behaviour of one of such plugins. The plugin dr
 
     }
 
-##### Step 2: Implement the essential methods
+##### Step 2: Implement setParameter()
+    @Override
+	public int setParameter(List param) {
+		error =false;
+		if(param == null){
+			error = true;
+			return 1;
+		}	
+		if(param.size()!=1){
+			error = true;
+			return 1;
+		}
+		Object o = param.get(0);
+		if(o.getClass().equals(String.class)){
+			//set variables used by this plugin
+			inputString = (String) o;
+			return 0;
+		}
+		error = true;
+		return 1;
+	}
